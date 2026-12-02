@@ -4,10 +4,10 @@
     "fuente": "Fisios Suelo Pélvico (https://fisiossuelopelvico.com/)",
     "licencia": "CC BY 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-    "cita": "Fisios Suelo Pélvico, 19 de noviembre de 2026. https://fisiossuelopelvico.com/datos/clinicas.json",
-    "generado": "2026-11-19T09:59:34+01:00",
-    "total": 93,
-    "provincias": 40,
+    "cita": "Fisios Suelo Pélvico, 2 de diciembre de 2026. https://fisiossuelopelvico.com/datos/clinicas.json",
+    "generado": "2026-12-02T03:30:09+01:00",
+    "total": 103,
+    "provincias": 41,
     "criterio": "Entran clínicas cuyo núcleo es la fisioterapia del suelo pélvico y unidades de suelo pélvico de centros con otras especialidades (solo si una fisioterapeuta del equipo ha acreditado un posgrado en suelo pélvico), con web propia. No entran coworkings, unidades de hospitales ni clínicas generalistas. No es un censo: puede haber clínicas que aún no están.",
     "notas": [
         "Sin teléfono ni correo: están en la ficha de cada clínica.",
@@ -160,15 +160,44 @@
                 "Diástasis abdominal",
                 "Dolor pélvico crónico",
                 "Embarazo y preparto",
+                "Endometriosis",
                 "Incontinencia urinaria y fecal",
                 "Postparto y recuperación",
                 "Prolapsos de órganos pélvicos",
-                "Suelo pélvico masculino"
+                "Rehabilitación postquirúrgica pélvica",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
             ],
             "web": "https://cifipsuelopelvico.com",
             "destacada": false,
-            "verificada": false,
-            "actualizada": "2026-06-21"
+            "verificada": true,
+            "actualizada": "2026-11-23"
+        },
+        {
+            "nombre": "Clínica Bregma",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/clinica-bregma-elche/",
+            "municipio": "Elche",
+            "provincia": "Alicante",
+            "latitud": 38.25744,
+            "longitud": -0.70381,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Embarazo y preparto",
+                "Endometriosis",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://clinicabregma.es",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-11-25"
         },
         {
             "nombre": "Cuida tu Pelvis – Andrea Carrillo Orihuela",
@@ -410,6 +439,29 @@
             "actualizada": "2026-07-10"
         },
         {
+            "nombre": "FisioAct",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/fisioact-barcelona/",
+            "municipio": "Barcelona",
+            "provincia": "Barcelona",
+            "latitud": 41.39016,
+            "longitud": 2.15001,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica"
+            ],
+            "web": "https://fisioact.com",
+            "destacada": false,
+            "verificada": false,
+            "actualizada": "2026-11-20"
+        },
+        {
             "nombre": "Fisioterapia del Suelo Pélvico – Mireia Ollé",
             "tipo": "clinica",
             "ficha": "https://fisiossuelopelvico.com/clinica/fisioterapia-del-suelo-pelvico-mireia-olle/",
@@ -428,6 +480,34 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-11-02"
+        },
+        {
+            "nombre": "Més Salut",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/mes-salut-barcelona/",
+            "municipio": "Barcelona",
+            "provincia": "Barcelona",
+            "latitud": 41.40359,
+            "longitud": 2.16035,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Endometriosis",
+                "Incontinencia urinaria y fecal",
+                "Menopausia",
+                "Menstruación y dismenorrea",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://fisiomessalut.cat",
+            "destacada": false,
+            "verificada": false,
+            "actualizada": "2026-11-24"
         },
         {
             "nombre": "Centre de Salut del Sòl Pelvià Granollers",
@@ -533,6 +613,35 @@
             "destacada": false,
             "verificada": true,
             "actualizada": "2026-11-09"
+        },
+        {
+            "nombre": "Arantza Cabrera Fisioterapia (Gernika)",
+            "tipo": "clinica",
+            "ficha": "https://fisiossuelopelvico.com/clinica/arantza-cabrera-gernika/",
+            "municipio": "Gernika",
+            "provincia": "Bizkaia",
+            "latitud": 43.31151,
+            "longitud": -2.67954,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Endometriosis",
+                "Incontinencia urinaria y fecal",
+                "Menopausia",
+                "Menstruación y dismenorrea",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://arantzacabrerafisio.es",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-11-30"
         },
         {
             "nombre": "Hazia Fisioterapia – Suelo Pélvico Getxo",
@@ -696,6 +805,28 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-08-06"
+        },
+        {
+            "nombre": "Más Fisioterapia, Más Salud Pélvica",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/mas-fisioterapia-ciudad-real/",
+            "municipio": "Ciudad Real",
+            "provincia": "Ciudad Real",
+            "latitud": 38.96944,
+            "longitud": -3.93775,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación",
+                "Sexología pélvica",
+                "Suelo pélvico masculino"
+            ],
+            "web": "https://masfisioterapia.es",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-11-24"
         },
         {
             "nombre": "Suelo Pélvico Córdoba – Salud pélvica y movimiento",
@@ -910,6 +1041,30 @@
             "actualizada": "2026-08-06"
         },
         {
+            "nombre": "Laia León Fisio",
+            "tipo": "clinica",
+            "ficha": "https://fisiossuelopelvico.com/clinica/laia-leon-fisio-huesca/",
+            "municipio": "Huesca",
+            "provincia": "Huesca",
+            "latitud": 42.13851,
+            "longitud": -0.41849,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Menopausia",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Suelo pélvico masculino"
+            ],
+            "web": "https://sites.google.com/view/laialeonfisioterapia/inicio",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-11-30"
+        },
+        {
             "nombre": "Sabrina Dengra | Suelo Pélvico Ibiza",
             "tipo": "clinica",
             "ficha": "https://fisiossuelopelvico.com/clinica/sabrina-dengra-suelo-pelvico-ibiza/",
@@ -1005,6 +1160,32 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-06-21"
+        },
+        {
+            "nombre": "Nazareth Castillo Fisioterapia",
+            "tipo": "clinica",
+            "ficha": "https://fisiossuelopelvico.com/clinica/nazareth-castillo-fisioterapia-calahorra/",
+            "municipio": "Calahorra",
+            "provincia": "La Rioja",
+            "latitud": 42.30829,
+            "longitud": -1.9687,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Menstruación y dismenorrea",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://nazarethfisioterapia.es/",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-11-25"
         },
         {
             "nombre": "Clínica Physia",
@@ -1399,7 +1580,7 @@
             "web": "https://fisio-especialistas.com",
             "destacada": true,
             "verificada": false,
-            "actualizada": "2026-11-18"
+            "actualizada": "2026-11-20"
         },
         {
             "nombre": "Fisiopelvis",
@@ -1446,6 +1627,34 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-06-23"
+        },
+        {
+            "nombre": "Mainos Fisioterapia",
+            "tipo": "clinica",
+            "ficha": "https://fisiossuelopelvico.com/clinica/mainos-fisioterapia-madrid/",
+            "municipio": "Madrid",
+            "provincia": "Madrid",
+            "latitud": 40.4052,
+            "longitud": -3.6502,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Endometriosis",
+                "Incontinencia urinaria y fecal",
+                "Menopausia",
+                "Menstruación y dismenorrea",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://mainosfisioterapia.com",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-11-26"
         },
         {
             "nombre": "Zenit Ventas",
@@ -1667,6 +1876,32 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-10-03"
+        },
+        {
+            "nombre": "PhisiuM",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/phisium-tudela/",
+            "municipio": "Tudela",
+            "provincia": "Navarra",
+            "latitud": 42.05969,
+            "longitud": -1.61796,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://phisium.es",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-11-23"
         },
         {
             "nombre": "Clínica Melius",
@@ -2098,6 +2333,27 @@
             "destacada": false,
             "verificada": true,
             "actualizada": "2026-11-02"
+        },
+        {
+            "nombre": "Silvia Ferrandis Fisioterapia",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/silvia-ferrandis-fisioterapia-betera/",
+            "municipio": "Bétera",
+            "provincia": "Valencia",
+            "latitud": 39.59133,
+            "longitud": -0.46117,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos"
+            ],
+            "web": "https://silviaferrandisfisioterapia.es",
+            "destacada": false,
+            "verificada": false,
+            "actualizada": "2026-11-20"
         },
         {
             "nombre": "Clínica María González",
