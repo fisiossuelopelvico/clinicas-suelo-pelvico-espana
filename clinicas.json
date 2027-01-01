@@ -4,10 +4,10 @@
     "fuente": "Fisios Suelo Pélvico (https://fisiossuelopelvico.com/)",
     "licencia": "CC BY 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-    "cita": "Fisios Suelo Pélvico, 2 de diciembre de 2026. https://fisiossuelopelvico.com/datos/clinicas.json",
-    "generado": "2026-12-02T03:30:09+01:00",
-    "total": 103,
-    "provincias": 41,
+    "cita": "Fisios Suelo Pélvico, 1 de enero de 2027. https://fisiossuelopelvico.com/datos/clinicas.json",
+    "generado": "2027-01-01T15:53:58+01:00",
+    "total": 110,
+    "provincias": 44,
     "criterio": "Entran clínicas cuyo núcleo es la fisioterapia del suelo pélvico y unidades de suelo pélvico de centros con otras especialidades (solo si una fisioterapeuta del equipo ha acreditado un posgrado en suelo pélvico), con web propia. No entran coworkings, unidades de hospitales ni clínicas generalistas. No es un censo: puede haber clínicas que aún no están.",
     "notas": [
         "Sin teléfono ni correo: están en la ficha de cada clínica.",
@@ -274,7 +274,7 @@
                 "Vaginismo y dispareunia"
             ],
             "web": "https://suelopelvicoalmeria.com",
-            "destacada": false,
+            "destacada": true,
             "verificada": true,
             "actualizada": "2026-10-11"
         },
@@ -362,7 +362,7 @@
             ],
             "web": "https://elenaaguilarfisio.com",
             "destacada": false,
-            "verificada": false,
+            "verificada": true,
             "actualizada": "2026-06-22"
         },
         {
@@ -386,7 +386,7 @@
                 "Vaginismo y dispareunia"
             ],
             "web": "https://femiaclinic.es",
-            "destacada": false,
+            "destacada": true,
             "verificada": true,
             "actualizada": "2026-10-29"
         },
@@ -854,6 +854,26 @@
             "actualizada": "2026-06-22"
         },
         {
+            "nombre": "FisioElena",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/fisioelena-tarancon/",
+            "municipio": "Tarancón",
+            "provincia": "Cuenca",
+            "latitud": 40.01192,
+            "longitud": -3.01951,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Dolor pélvico crónico",
+                "Incontinencia urinaria y fecal",
+                "Sexología pélvica",
+                "Suelo pélvico masculino"
+            ],
+            "web": "https://www.fisioelena.com",
+            "destacada": true,
+            "verificada": true,
+            "actualizada": "2026-12-07"
+        },
+        {
             "nombre": "Ane Iriondo Fisioterapia",
             "tipo": "clinica",
             "ficha": "https://fisiossuelopelvico.com/clinica/ane-iriondo-fisioterapia/",
@@ -1286,7 +1306,7 @@
             "web": "https://fisioponton.es",
             "destacada": false,
             "verificada": true,
-            "actualizada": "2026-09-30"
+            "actualizada": "2026-12-02"
         },
         {
             "nombre": "Lorena Pampín Fisioterapia",
@@ -1342,6 +1362,60 @@
             "destacada": false,
             "verificada": true,
             "actualizada": "2026-10-06"
+        },
+        {
+            "nombre": "FisioandTherapies",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/fisioandtherapies-alcala-de-henares/",
+            "municipio": "Alcalá de Henares",
+            "provincia": "Madrid",
+            "latitud": 40.48385,
+            "longitud": -3.36853,
+            "modalidad": "ambas",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Endometriosis",
+                "Incontinencia urinaria y fecal",
+                "Menopausia",
+                "Menstruación y dismenorrea",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://www.fisioandtherapies.com",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-12-14"
+        },
+        {
+            "nombre": "Laura Calzado Fisioterapia",
+            "tipo": "clinica",
+            "ficha": "https://fisiossuelopelvico.com/clinica/laura-calzado-fisioterapia-alcala-de-henares/",
+            "municipio": "Alcalá de Henares",
+            "provincia": "Madrid",
+            "latitud": 40.48509,
+            "longitud": -3.39114,
+            "modalidad": "ambas",
+            "especialidades": [
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://lcfisioterapia.com/",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-12-05"
         },
         {
             "nombre": "RM Fisioterapia",
@@ -1477,7 +1551,7 @@
             "web": "https://www.pilarsanzfisioterapia.com/",
             "destacada": false,
             "verificada": true,
-            "actualizada": "2026-10-22"
+            "actualizada": "2026-12-02"
         },
         {
             "nombre": "@yoymivulva – Fisioterapia de Suelo Pélvico",
@@ -1652,9 +1726,9 @@
                 "Vaginismo y dispareunia"
             ],
             "web": "https://mainosfisioterapia.com",
-            "destacada": false,
+            "destacada": true,
             "verificada": true,
-            "actualizada": "2026-11-26"
+            "actualizada": "2026-12-23"
         },
         {
             "nombre": "Zenit Ventas",
@@ -1926,6 +2000,34 @@
             "actualizada": "2026-08-06"
         },
         {
+            "nombre": "Clínica Yenes",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/clinica-yenes-palencia/",
+            "municipio": "Palencia",
+            "provincia": "Palencia",
+            "latitud": 42.01071,
+            "longitud": -4.5363,
+            "modalidad": "ambas",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Endometriosis",
+                "Incontinencia urinaria y fecal",
+                "Menopausia",
+                "Menstruación y dismenorrea",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://www.clinicayenes.es/",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-12-15"
+        },
+        {
             "nombre": "Innova Fisioterapia",
             "tipo": "clinica",
             "ficha": "https://fisiossuelopelvico.com/clinica/innova-fisioterapia/",
@@ -2025,7 +2127,7 @@
             "web": "https://kaleasaludymovimiento.es",
             "destacada": true,
             "verificada": true,
-            "actualizada": "2026-10-20"
+            "actualizada": "2026-12-21"
         },
         {
             "nombre": "Dualva Fisioterapia – Suelo Pélvico Tenerife",
@@ -2050,6 +2152,26 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-06-23"
+        },
+        {
+            "nombre": "DM Fisioterapia",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/dm-fisioterapia-tenerife/",
+            "municipio": "Santa Cruz de Tenerife",
+            "provincia": "Santa Cruz de Tenerife",
+            "latitud": 28.46997,
+            "longitud": -16.26087,
+            "modalidad": "ambas",
+            "especialidades": [
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación"
+            ],
+            "web": "https://www.dmovafisioterapia.com",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-12-29"
         },
         {
             "nombre": "Fisio+ Segovia – Suelo Pélvico",
@@ -2332,7 +2454,7 @@
             "web": "https://espaciocarlamartinez.com",
             "destacada": false,
             "verificada": true,
-            "actualizada": "2026-11-02"
+            "actualizada": "2026-12-14"
         },
         {
             "nombre": "Silvia Ferrandis Fisioterapia",
@@ -2409,7 +2531,7 @@
                 "Vaginismo y dispareunia"
             ],
             "web": "https://fisioamanda.es/",
-            "destacada": false,
+            "destacada": true,
             "verificada": true,
             "actualizada": "2026-10-15"
         },
@@ -2432,6 +2554,35 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-06-21"
+        },
+        {
+            "nombre": "menejaT fit",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/menejat-fit-valencia/",
+            "municipio": "Valencia",
+            "provincia": "Valencia",
+            "latitud": 39.48308,
+            "longitud": -0.32801,
+            "modalidad": "ambas",
+            "especialidades": [
+                "Diástasis abdominal",
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Endometriosis",
+                "Incontinencia urinaria y fecal",
+                "Menopausia",
+                "Menstruación y dismenorrea",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Sexología pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://menejat.com/",
+            "destacada": true,
+            "verificada": true,
+            "actualizada": "2026-12-21"
         },
         {
             "nombre": "Vanesa Vallet Suelo Pélvico",
@@ -2483,6 +2634,30 @@
             "destacada": false,
             "verificada": false,
             "actualizada": "2026-10-06"
+        },
+        {
+            "nombre": "EBH Fisioterapia y Salud Pélvica",
+            "tipo": "unidad",
+            "ficha": "https://fisiossuelopelvico.com/clinica/ebh-fisioterapia-zamora/",
+            "municipio": "Zamora",
+            "provincia": "Zamora",
+            "latitud": 41.5048,
+            "longitud": -5.7384,
+            "modalidad": "presencial",
+            "especialidades": [
+                "Dolor pélvico crónico",
+                "Embarazo y preparto",
+                "Incontinencia urinaria y fecal",
+                "Postparto y recuperación",
+                "Prolapsos de órganos pélvicos",
+                "Rehabilitación postquirúrgica pélvica",
+                "Suelo pélvico masculino",
+                "Vaginismo y dispareunia"
+            ],
+            "web": "https://ebhfisioterapia.es",
+            "destacada": false,
+            "verificada": true,
+            "actualizada": "2026-12-15"
         },
         {
             "nombre": "Fisioterapia Alba Puértolas",
